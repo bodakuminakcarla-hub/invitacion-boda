@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Invitación · Gabriel y Carla</title>
-<meta name="description" content="Matrimonio de Gabriel y Carla · viernes 26 de marzo de 2027 · San Esteban">
+<title>Invitación · Kuminak y Carla</title>
+<meta name="description" content="Matrimonio de Kuminak y Carla · viernes 26 de marzo de 2027 · San Esteban">
 <meta name="theme-color" content="#1d0710">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,6 +15,10 @@
     --paper: #f4e6e1;
     --rose: #a24a60;
     --cream: #fbefe8;
+    --moss: #8c4a5b; --moss-l: rgba(140, 74, 91, .18);
+    --sky: #3f6a85; --sky-l: rgba(143, 188, 212, .28);
+    --beige: #8a6a3c; --beige-l: rgba(222, 200, 160, .42);
+    --pink: #a24a60; --pink-l: rgba(228, 160, 175, .26);
     --serif: "Cormorant Garamond", "EB Garamond", "Palatino Linotype", Georgia, serif;
     --fw: min(100vw, calc((100vh - 132px) * .8));
   }
@@ -157,7 +161,7 @@
   .lq-dots span:nth-child(2) { animation-delay: .25s; } .lq-dots span:nth-child(3) { animation-delay: .5s; }
   @keyframes blink { 0%, 100% { opacity: .15; } 50% { opacity: 1; } }
   .lq-pre { font-size: 1rem; letter-spacing: .38em; text-transform: uppercase; font-weight: 600; margin: 0 0 22px; opacity: .9; }
-  .lq-beat { margin: 0; max-width: 20em; font-style: italic; font-weight: 500; font-size: clamp(1.9rem, 7.4vw, 3.1rem); line-height: 1.25; text-shadow: 0 0 30px rgba(255, 120, 150, .35), 0 2px 24px rgba(0, 0, 0, .5); }
+  .lq-beat { margin: 0; max-width: 20em; font-style: normal; font-weight: 500; font-size: clamp(1.9rem, 7.4vw, 3.1rem); line-height: 1.25; text-shadow: 0 0 30px rgba(255, 120, 150, .35), 0 2px 24px rgba(0, 0, 0, .5); }
   .lq-beat-in { display: block; transform-origin: 50% 50%; will-change: transform; }
   .scene.live .lq-beat-in, .scene.active .lq-beat-in { animation: beat 1.7s ease-in-out 2.2s infinite; }
   @keyframes beat { 0%, 62%, 100% { transform: scale(1); } 10% { transform: scale(1.045); } 22% { transform: scale(1); } 32% { transform: scale(1.065); } 48% { transform: scale(1); } }
@@ -167,14 +171,33 @@
   .lsheet { justify-content: flex-start; overflow-y: auto; -webkit-overflow-scrolling: touch; touch-action: pan-y; padding: 66px 14px 90px; user-select: text; -webkit-user-select: text; cursor: auto; }
   .lsheet .sheet { margin: auto; width: 100%; }
   .lsheet .sheet .strong { font-weight: 600; font-size: 1.45rem; }
-  .lsheet .correo { font-size: 1.15rem; letter-spacing: .02em; word-break: break-all; }
-  .lsheet .correo a { color: var(--ink); }
+  .lsheet .correo { font-size: 1.15rem; letter-spacing: 0; }
+  .lsheet .correo a { white-space: nowrap; }
+  .lsheet .correo a { color: var(--ink); text-decoration: none; }
   .lsheet .firma { font-style: italic; font-size: 1.55rem; margin: 0; }
-  .regalo { margin: 4px -4px 0; padding: 7px; background: var(--ink); box-shadow: 0 10px 26px rgba(58, 10, 23, .35); }
-  .regalo-in { padding: 26px 16px 24px; border: 1px solid rgba(251, 239, 232, .55); color: var(--cream); }
-  .sheet .regalo-k { margin: 0 0 10px; font-size: .8rem; letter-spacing: .34em; text-transform: uppercase; font-weight: 600; opacity: .85; }
-  .sheet .regalo-t { margin: 0 0 14px; font-style: italic; font-weight: 500; font-size: 2.1rem; letter-spacing: 0; text-transform: none; line-height: 1.1; }
-  .sheet .regalo-p { margin: 0 0 18px; color: var(--cream); }
+  /* ---------- Color en la hoja de información ---------- */
+  .palette { display: flex; width: 180px; height: 5px; margin: 16px auto 4px; }
+  .palette i { flex: 1; }
+  .palette i:nth-child(1) { background: var(--ink); } .palette i:nth-child(2) { background: #d79aa6; } .palette i:nth-child(3) { background: #d9c7a1; } .palette i:nth-child(4) { background: #8c4a5b; } .palette i:nth-child(5) { background: #8fbcd4; }
+  .info .eyebrow { color: var(--moss); }
+  .info h1 { font-size: clamp(2rem, 9.5vw, 2.6rem); white-space: nowrap; }
+  .info .btn.moss { color: var(--moss); border-color: var(--moss); } .info .btn.moss:hover, .info .btn.moss:focus-visible { background: var(--moss); color: var(--paper); }
+  .info .btn.sky { color: var(--sky); border-color: var(--sky); } .info .btn.sky:hover, .info .btn.sky:focus-visible { background: var(--sky); color: var(--paper); }
+  .info .notes { gap: 14px; }
+  .info .notes > div { padding: 16px 14px 8px; border: 1px solid transparent; border-radius: 2px; }
+  .info .notes > div:nth-child(1) { border-color: rgba(138, 106, 60, .7); }
+  .info .notes > div:nth-child(1) h2 { color: var(--beige); }
+  .info .notes > div:nth-child(2) { border-color: rgba(63, 106, 133, .7); }
+  .info .notes > div:nth-child(2) h2 { color: var(--sky); }
+  .info .rsvp-box { margin: 0 -6px; padding: 24px 18px 20px; background: var(--pink-l); border: 1px solid rgba(162, 74, 96, .35); border-radius: 2px; }
+  .info .rsvp-box > h2 { color: var(--pink); }
+  .info .rsvp-box .btn { letter-spacing: .12em; padding-left: 12px; padding-right: 12px; white-space: nowrap; }
+  .info .rule { border-color: rgba(138, 106, 60, .55); opacity: .9; }
+  /* segunda hoja: lista de novios */
+  .sheet.lista { margin-top: 44px; padding: 40px 22px 36px; background: var(--ink); background-image: none; color: var(--cream); box-shadow: 0 0 0 7px var(--paper), 0 28px 60px rgba(0, 0, 0, .55); }
+  .sheet.lista::before { border-color: rgba(251, 239, 232, .55); }
+  .sheet.lista .regalo-k { margin: 0 0 10px; font-size: .8rem; letter-spacing: .34em; text-transform: uppercase; font-weight: 600; opacity: .85; }
+  .sheet.lista .regalo-t { margin: 0 0 22px; font-style: italic; font-weight: 500; font-size: 2.1rem; letter-spacing: 0; text-transform: none; line-height: 1.1; }
   .btn.light { color: var(--cream); border-color: rgba(251, 239, 232, .7); }
   .btn.light:hover, .btn.light:focus-visible { background: var(--cream); color: var(--ink); }
   .to-lista { text-align: center; margin: 34px 0 0; }
@@ -191,12 +214,12 @@
 
 <div id="loader">Cargando invitación…</div>
 
-<main id="stage" tabindex="0" aria-label="Invitación de matrimonio de Gabriel y Carla">
+<main id="stage" tabindex="0" aria-label="Invitación de matrimonio de Kuminak y Carla">
 
   <!-- 1 · Portada -->
   <section class="scene" aria-label="Portada">
     <div class="bg"></div>
-    <div class="frame"><div class="kb"><img class="art" data-src="1" alt="Portada: Invitación de boda de Gabriel y Carla" draggable="false"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 25.0% 15.6% at 15.7% 7.4%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 25.0% 15.6% at 15.7% 7.4%,#000 40%,transparent 100%);transform-origin:0.0% 0.0%;--a:2.4deg;--t:6.5s;--dl:0s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 23.1% 15.6% at 83.8% 8.1%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 23.1% 15.6% at 83.8% 8.1%,#000 40%,transparent 100%);transform-origin:100.0% 0.0%;--a:2.2deg;--t:7.2s;--dl:-2s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 12.0% 17.0% at 5.1% 28.1%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 12.0% 17.0% at 5.1% 28.1%,#000 40%,transparent 100%);transform-origin:0.0% 22.2%;--a:2.0deg;--t:5.8s;--dl:-1s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 12.0% 17.0% at 95.4% 29.6%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 12.0% 17.0% at 95.4% 29.6%,#000 40%,transparent 100%);transform-origin:100.0% 22.2%;--a:2.2deg;--t:6.2s;--dl:-3.5s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 10.2% 11.1% at 4.2% 56.3%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 10.2% 11.1% at 4.2% 56.3%,#000 40%,transparent 100%);transform-origin:0.0% 59.3%;--a:2.4deg;--t:7.0s;--dl:-2.5s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 11.1% 11.9% at 95.4% 56.3%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 11.1% 11.9% at 95.4% 56.3%,#000 40%,transparent 100%);transform-origin:100.0% 59.3%;--a:2.4deg;--t:6.4s;--dl:-0.5s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 22.2% 14.8% at 8.3% 88.1%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 22.2% 14.8% at 8.3% 88.1%,#000 40%,transparent 100%);transform-origin:0.0% 100.0%;--a:2.4deg;--t:6.8s;--dl:-4s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 23.1% 14.8% at 92.6% 88.9%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 23.1% 14.8% at 92.6% 88.9%,#000 40%,transparent 100%);transform-origin:100.0% 100.0%;--a:2.2deg;--t:7.4s;--dl:-1.5s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 17.6% 7.4% at 29.6% 96.3%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 17.6% 7.4% at 29.6% 96.3%,#000 40%,transparent 100%);transform-origin:23.1% 100.0%;--a:1.8deg;--t:5.6s;--dl:-3s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 18.5% 7.4% at 75.0% 96.3%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 18.5% 7.4% at 75.0% 96.3%,#000 40%,transparent 100%);transform-origin:81.5% 100.0%;--a:1.8deg;--t:6.0s;--dl:-5s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 18.5% 6.7% at 46.3% 3.0%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 18.5% 6.7% at 46.3% 3.0%,#000 40%,transparent 100%);transform-origin:50.0% 0.0%;--a:1.6deg;--t:6.0s;--dl:-2s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 17.6% 6.7% at 74.1% 2.2%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 17.6% 6.7% at 74.1% 2.2%,#000 40%,transparent 100%);transform-origin:74.1% 0.0%;--a:1.6deg;--t:6.6s;--dl:-4s"><img class="art breathe" data-src="1" alt="" draggable="false" style="clip-path:polygon(50.00% 33.70%,43.52% 24.44%,35.19% 22.22%,24.07% 24.44%,16.67% 29.63%,11.11% 38.52%,12.04% 47.41%,19.44% 56.30%,27.78% 66.67%,37.04% 75.56%,46.30% 82.22%,50.00% 84.07%,53.70% 82.22%,62.96% 75.56%,72.22% 66.67%,80.56% 56.30%,87.96% 47.41%,88.89% 38.52%,83.33% 29.63%,75.93% 24.44%,64.81% 22.22%,56.48% 24.44%)"><div class="fx sheen" style="clip-path:polygon(50.00% 33.70%,43.52% 24.44%,35.19% 22.22%,24.07% 24.44%,16.67% 29.63%,11.11% 38.52%,12.04% 47.41%,19.44% 56.30%,27.78% 66.67%,37.04% 75.56%,46.30% 82.22%,50.00% 84.07%,53.70% 82.22%,62.96% 75.56%,72.22% 66.67%,80.56% 56.30%,87.96% 47.41%,88.89% 38.52%,83.33% 29.63%,75.93% 24.44%,64.81% 22.22%,56.48% 24.44%)"></div><div class="fx"><i class="tw" style="left:21%;top:29%"></i><i class="tw" style="left:79%;top:34%;--d:1.4s"></i><i class="tw" style="left:50%;top:84%;--d:2.6s"></i><i class="tw" style="left:30%;top:62%;--d:3.3s"></i></div><div class="fx motes" data-motes="12"></div></div></div>
+    <div class="frame"><div class="kb"><img class="art" data-src="1" alt="Portada: Invitación de boda de Kuminak y Carla" draggable="false"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 25.0% 15.6% at 15.7% 7.4%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 25.0% 15.6% at 15.7% 7.4%,#000 40%,transparent 100%);transform-origin:0.0% 0.0%;--a:2.4deg;--t:6.5s;--dl:0s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 23.1% 15.6% at 83.8% 8.1%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 23.1% 15.6% at 83.8% 8.1%,#000 40%,transparent 100%);transform-origin:100.0% 0.0%;--a:2.2deg;--t:7.2s;--dl:-2s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 12.0% 17.0% at 5.1% 28.1%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 12.0% 17.0% at 5.1% 28.1%,#000 40%,transparent 100%);transform-origin:0.0% 22.2%;--a:2.0deg;--t:5.8s;--dl:-1s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 12.0% 17.0% at 95.4% 29.6%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 12.0% 17.0% at 95.4% 29.6%,#000 40%,transparent 100%);transform-origin:100.0% 22.2%;--a:2.2deg;--t:6.2s;--dl:-3.5s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 10.2% 11.1% at 4.2% 56.3%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 10.2% 11.1% at 4.2% 56.3%,#000 40%,transparent 100%);transform-origin:0.0% 59.3%;--a:2.4deg;--t:7.0s;--dl:-2.5s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 11.1% 11.9% at 95.4% 56.3%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 11.1% 11.9% at 95.4% 56.3%,#000 40%,transparent 100%);transform-origin:100.0% 59.3%;--a:2.4deg;--t:6.4s;--dl:-0.5s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 22.2% 14.8% at 8.3% 88.1%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 22.2% 14.8% at 8.3% 88.1%,#000 40%,transparent 100%);transform-origin:0.0% 100.0%;--a:2.4deg;--t:6.8s;--dl:-4s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 23.1% 14.8% at 92.6% 88.9%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 23.1% 14.8% at 92.6% 88.9%,#000 40%,transparent 100%);transform-origin:100.0% 100.0%;--a:2.2deg;--t:7.4s;--dl:-1.5s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 17.6% 7.4% at 29.6% 96.3%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 17.6% 7.4% at 29.6% 96.3%,#000 40%,transparent 100%);transform-origin:23.1% 100.0%;--a:1.8deg;--t:5.6s;--dl:-3s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 18.5% 7.4% at 75.0% 96.3%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 18.5% 7.4% at 75.0% 96.3%,#000 40%,transparent 100%);transform-origin:81.5% 100.0%;--a:1.8deg;--t:6.0s;--dl:-5s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 18.5% 6.7% at 46.3% 3.0%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 18.5% 6.7% at 46.3% 3.0%,#000 40%,transparent 100%);transform-origin:50.0% 0.0%;--a:1.6deg;--t:6.0s;--dl:-2s"><img class="art sway" data-src="1" alt="" draggable="false" style="-webkit-mask-image:radial-gradient(ellipse 17.6% 6.7% at 74.1% 2.2%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 17.6% 6.7% at 74.1% 2.2%,#000 40%,transparent 100%);transform-origin:74.1% 0.0%;--a:1.6deg;--t:6.6s;--dl:-4s"><img class="art breathe" data-src="1" alt="" draggable="false" style="clip-path:polygon(50.00% 33.70%,43.52% 24.44%,35.19% 22.22%,24.07% 24.44%,16.67% 29.63%,11.11% 38.52%,12.04% 47.41%,19.44% 56.30%,27.78% 66.67%,37.04% 75.56%,46.30% 82.22%,50.00% 84.07%,53.70% 82.22%,62.96% 75.56%,72.22% 66.67%,80.56% 56.30%,87.96% 47.41%,88.89% 38.52%,83.33% 29.63%,75.93% 24.44%,64.81% 22.22%,56.48% 24.44%)"><div class="fx sheen" style="clip-path:polygon(50.00% 33.70%,43.52% 24.44%,35.19% 22.22%,24.07% 24.44%,16.67% 29.63%,11.11% 38.52%,12.04% 47.41%,19.44% 56.30%,27.78% 66.67%,37.04% 75.56%,46.30% 82.22%,50.00% 84.07%,53.70% 82.22%,62.96% 75.56%,72.22% 66.67%,80.56% 56.30%,87.96% 47.41%,88.89% 38.52%,83.33% 29.63%,75.93% 24.44%,64.81% 22.22%,56.48% 24.44%)"></div><div class="fx"><i class="tw" style="left:21%;top:29%"></i><i class="tw" style="left:79%;top:34%;--d:1.4s"></i><i class="tw" style="left:50%;top:84%;--d:2.6s"></i><i class="tw" style="left:30%;top:62%;--d:3.3s"></i></div><div class="fx motes" data-motes="12"></div></div></div>
   </section>
 
   <!-- 2 · Sobre cerrado (se abre) -->
@@ -217,14 +240,15 @@
   <section class="scene rsvp" aria-label="Detalles y confirmación de asistencia">
     <div class="bg"></div>
     <div class="scroll">
-      <article class="sheet">
+      <article class="sheet info">
         <p class="eyebrow">Matrimonio</p>
-        <h1>Gabriel &amp; Carla</h1>
+        <h1>Kuminak &amp; Carla</h1>
+        <div class="palette" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
         <p>Viernes 26 de marzo de 2027<br>Desde las 18:00 horas</p>
         <p>Callejón Los Jiménez, Parcela 14<br>San Esteban</p>
         <div class="btns">
-          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Callej%C3%B3n%20Los%20Jim%C3%A9nez%20Parcela%2014%2C%20San%20Esteban%2C%20Chile">Ver mapa</a>
-          <a class="btn" target="_blank" rel="noopener" href="https://waze.com/ul?q=Callej%C3%B3n%20Los%20Jim%C3%A9nez%20Parcela%2014%2C%20San%20Esteban%2C%20Chile&navigate=yes">Waze</a>
+          <a class="btn moss" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Callej%C3%B3n%20Los%20Jim%C3%A9nez%20Parcela%2014%2C%20San%20Esteban%2C%20Chile">Ver mapa</a>
+          <a class="btn sky" target="_blank" rel="noopener" href="https://waze.com/ul?q=Callej%C3%B3n%20Los%20Jim%C3%A9nez%20Parcela%2014%2C%20San%20Esteban%2C%20Chile&navigate=yes">Waze</a>
         </div>
         <hr class="rule">
         <div class="notes">
@@ -232,6 +256,7 @@
           <div><h2>Celebración</h2><p>Celebraremos hasta que el sol vuelva a aparecer.</p></div>
         </div>
         <hr class="rule">
+        <div class="rsvp-box">
         <h2>Confirmación de asistencia</h2>
         <p>Se ruega confirmar hasta el 14 de febrero de 2027.</p>
 
@@ -248,7 +273,7 @@
           </fieldset>
           <div id="si-fields">
             <label>Acompañantes (máximo 1)
-              <select name="n"><option value="0">Voy solo/a (0 acompañantes)</option><option value="1">1 acompañante</option></select>
+              <select name="n"><option value="0">Voy solo/a (sin acompañantes)</option><option value="1">1 acompañante</option></select>
             </label>
             <label id="acomp-l" hidden>Nombre de tu acompañante
               <input type="text" name="acomp">
@@ -271,16 +296,13 @@
           <textarea class="copybox" id="copy-box" rows="6" readonly></textarea>
           <button class="btn" type="button" id="copy-btn">Copiar mensaje</button>
         </div>
-
-        <hr class="rule">
-        <div class="regalo">
-          <div class="regalo-in">
-            <p class="regalo-k">Un detalle para nosotros</p>
-            <h2 class="regalo-t">Lista de novios</h2>
-            <p class="regalo-p">Si deseas tener un detalle con nosotros, hemos preparado una lista.</p>
-            <div class="btns"><button class="btn light" type="button" id="to-lista">Ver lista de novios</button></div>
-          </div>
         </div>
+      </article>
+
+      <article class="sheet lista">
+        <p class="regalo-k">Un detalle para nosotros</p>
+        <h2 class="regalo-t">Lista de novios</h2>
+        <div class="btns" style="margin-top:0"><button class="btn light" type="button" id="to-lista">Ver lista de novios</button></div>
       </article>
       <figure class="finale"><img data-src="2" alt="Tarjeta con un caballo y la frase «If I don't go, I will never know»" draggable="false"></figure>
     </div>
@@ -289,7 +311,7 @@
   <!-- 4 · Lista de novios: título -->
   <section class="scene lscene" aria-label="Lista de novios">
     <div class="lbg" aria-hidden="true"></div><div class="lvig"></div>
-    <p class="lq lq-eyebrow" style="--i:0">Gabriel &amp; Carla</p>
+    <p class="lq lq-eyebrow" style="--i:0">Kuminak &amp; Carla</p>
     <h1 class="lq lq-h1" style="--i:1">Lista de novios</h1>
     <div class="lq lq-orn" style="--i:2"></div>
   </section>
@@ -301,11 +323,11 @@
   </section>
 
   <!-- 6 · El deseo (con latido) -->
-  <section class="scene lscene" aria-label="Deseamos poder costear">
+  <section class="scene lscene" aria-label="Deseamos">
     <div class="lbg" aria-hidden="true"></div><div class="lvig"></div>
     <div class="lq-glow"></div>
-    <p class="lq lq-pre" style="--i:0">Deseamos poder costear</p>
-    <p class="lq lq-beat" style="--i:1"><span class="lq-beat-in">un viaje y los costos asociados para estudiar en la cuna del positivismo lógico <span style="white-space:nowrap">(Viena o alrededores)</span></span></p>
+    <p class="lq lq-pre" style="--i:0">Deseamos</p>
+    <p class="lq lq-beat" style="--i:1"><span class="lq-beat-in">Un viaje para estudiar en la cuna del Positivismo Lógico <span style="white-space:nowrap">(Viena o alrededores)</span></span></p>
   </section>
 
   <!-- 7 · Cómo aportar -->
@@ -314,13 +336,13 @@
     <article class="sheet lq" style="--i:0">
       <p class="strong">Tu aporte no tiene mínimo ni máximo.</p>
       <p>Cualquier gesto, grande o pequeño, será recibido con gratitud.</p>
-      <p style="margin-top:20px"><a class="btn solid" id="drive" href="PEGAR_AQUI_EL_ENLACE_DE_DRIVE" target="_blank" rel="noopener">Datos de transferencia</a></p>
+      <p style="margin-top:20px"><a class="btn solid" id="drive" href="https://docs.google.com/document/d/1fYxNSkfaA06lewekNqfyOYMlNLOGrqhHzseG5GQgq8E/edit?usp=sharing" target="_blank" rel="noopener">Datos de transferencia</a></p>
       <hr class="rule">
       <p>Si lo deseas, puedes escribirnos un correo para avisarnos del depósito y así poder agradecerte.</p>
-      <p class="correo">Correo: <a id="mailtxt" href="#">boda.kuminak.carla@gmail.com</a></p>
-      <p style="margin-top:14px"><a class="btn" id="mail" href="#">Avisar por correo</a></p>
+      <p class="correo">Correo:<br><a id="mailtxt" href="mailto:boda.kuminak.carla@gmail.com?subject=Aporte%20a%20la%20lista%20de%20novios&amp;body=Hola%2C%20Kuminak%20y%20Carla.%0A%0AQuer%C3%ADa%20avisarles%20que%20realic%C3%A9%20un%20aporte%20a%20su%20lista%20de%20novios.%0A%0ANombre%3A%20%0AMensaje%3A%20">boda.kuminak.carla@gmail.com</a></p>
+      <p style="margin-top:14px"><a class="btn" id="mail" href="mailto:boda.kuminak.carla@gmail.com?subject=Aporte%20a%20la%20lista%20de%20novios&amp;body=Hola%2C%20Kuminak%20y%20Carla.%0A%0AQuer%C3%ADa%20avisarles%20que%20realic%C3%A9%20un%20aporte%20a%20su%20lista%20de%20novios.%0A%0ANombre%3A%20%0AMensaje%3A%20">Avisar por correo</a></p>
       <hr class="rule">
-      <p class="firma">Gabriel &amp; Carla</p>
+      <p class="firma">Kuminak &amp; Carla</p>
     </article>
   </section>
 </main>
@@ -495,7 +517,7 @@
     });
     bgs[2].style.backgroundImage = 'url(' + SRC['1'] + ')';
     $$('.lbg').forEach(function (el) { el.style.backgroundImage = 'url(' + SRC['L'] + ')'; });
-    var mh = 'mailto:' + CONTACTO.email + '?subject=' + encodeURIComponent('Aporte a la lista de novios') + '&body=' + encodeURIComponent('Hola, Gabriel y Carla.\n\nQuería avisarles que realicé un aporte a su lista de novios.\n\nNombre: \nMensaje: ');
+    var mh = 'mailto:' + CONTACTO.email + '?subject=' + encodeURIComponent('Aporte a la lista de novios') + '&body=' + encodeURIComponent('Hola, Kuminak y Carla.\n\nQuería avisarles que realicé un aporte a su lista de novios.\n\nNombre: \nMensaje: ');
     $('#mail').href = mh; $('#mailtxt').href = mh;
     var fin = $('.finale'), scr = $('.rsvp .scroll');
     if ('IntersectionObserver' in window) {
